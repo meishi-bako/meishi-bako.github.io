@@ -1,6 +1,6 @@
 // 画面をこの端末に残して、すぐ開けるようにする（build.js が版の番号を入れる）
 // 名刺のデータやサーバーとのやり取りは、ここでは扱わない
-const PRE = 'meishi-bako-', CACHE = PRE + '0659ba593e09';
+const PRE = 'meishi-bako-', CACHE = PRE + '55ee78229de8';
 const SHELL = ['index.html', 'app.js', 'style.css', 'manifest.webmanifest', 'icon-32.png', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-192.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
